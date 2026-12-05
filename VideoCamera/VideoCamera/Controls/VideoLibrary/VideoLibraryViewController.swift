@@ -299,7 +299,7 @@ extension VideoLibraryViewController : UICollectionViewDataSource, UICollectionV
             header.label.text = dateFormat.string(from: self.movFileGroups[indexPath.section].files[0].creationDate!)
             return header
         default:
-            assert(false, "Invalid element type")
+            fatalError("Invalid element type")
         }
     }
     
